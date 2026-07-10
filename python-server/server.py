@@ -16,7 +16,7 @@ model = vosk.Model("model")
 # Build Vocabulary from locations.json
 vocab = set(["[unk]", "navigate", "to", "take", "me", "where", "is", "please", "find", "show", "go"])
 try:
-    with open(os.path.join(os.path.dirname(__file__), "../src/data/locations.json"), "r", encoding="utf-8") as f:
+    with open(os.path.join(os.path.dirname(__file__), "./data/locations.json"), "r", encoding="utf-8") as f:
         locations = json.load(f)
         for loc in locations:
             # Extract words from name, remove non-alphanumeric chars if needed but split is usually enough
